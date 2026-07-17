@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>QR Code Generator</h2>
+
+    <input type="text" id="qrText" placeholder="Enter text or URL">
+
+    <button onclick="generateQR()">Generate QR Code</button>
+    <button onclick="downloadQR()">Download QR Code</button>
+    <button onclick="resetQR()">Reset </button>
+
+    <div id="imgBox">
+        <img src="" id="qrImage">
+    </div>
+</div>
+<hr>
+
+<h3>Scan QR Code</h3>
+
+<div id="reader" style="width:300px;margin:auto;"></div>
+
+<p id="scanResult"></p>
+
+<script src="https://unpkg.com/html5-qrcode"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
